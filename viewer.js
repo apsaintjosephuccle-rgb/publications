@@ -117,7 +117,7 @@
       <button id="searchBtn" title="Rechercher" aria-label="Rechercher">🔎<span class="lbl"> Rechercher</span></button>
       <button id="shareBtn" title="Partager" aria-label="Partager">↗<span class="lbl"> Partager</span></button>
       <button id="full" title="Plein écran" aria-label="Plein écran">⛶<span class="lbl"> Plein écran</span></button>
-      <a id="download" download title="Télécharger" aria-label="Télécharger">⬇<span class="lbl"> Télécharger</span></a>
+      <a id="download" style="display:none" download title="Télécharger" aria-label="Télécharger">⬇<span class="lbl"> Télécharger</span></a>
       <div id="shareMenu" hidden>
         <a id="shareWa" target="_blank" rel="noopener">💬 WhatsApp</a>
         <a id="shareMail">✉️ E-mail</a>
