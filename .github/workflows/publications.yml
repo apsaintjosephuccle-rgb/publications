@@ -90,7 +90,7 @@ jobs:
                   print("Aperçu impossible pour", pdf.name, ":", e)
 
               version = hashlib.md5(pdf.read_bytes()).hexdigest()[:8]
-              desc = "Cliquez pour lire en ligne – " + SCHOOL
+              desc = "Le magazine des parents de l'École Saint-Joseph Uccle, à lire en ligne"
               pub = json.dumps({"name": name, "title": title,
                                 "pdf": "../" + urllib.parse.quote(pdf.name)},
                                ensure_ascii=False).replace("</", "<\\/")
