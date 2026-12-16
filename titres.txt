@@ -1,3 +1,12 @@
-   le-lien-01 = Le Lien n°1 – Octobre 2026
-   issue-1 = Newsletter n°1 – Septembre 2025
-   issue-2 = Newsletter n°2 – Décembre 2025
+le-lien-01 = Le Lien n°1 – Octobre 2026
+issue-1 = Newsletter n°1 – Septembre 2025
+issue-2 = Newsletter n°2 – Décembre 2025
+le-lien-02 = Le Lien n°2 – Décembre 2026
+le-lien-03 = Le Lien n°3
+le-lien-04 = Le Lien n°4
+le-lien-05 = Le Lien n°5
+le-lien-06 = Le Lien n°6
+le-lien-07 = Le Lien n°7
+le-lien-08 = Le Lien n°8
+le-lien-09 = Le Lien n°9
+le-lien-10 = Le Lien n°10
